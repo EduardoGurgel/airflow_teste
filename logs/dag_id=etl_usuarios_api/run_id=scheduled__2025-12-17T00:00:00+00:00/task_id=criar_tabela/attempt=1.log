@@ -1,0 +1,33 @@
+[2025-12-18T11:34:29.002-0300] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-12-18T11:34:29.012-0300] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_usuarios_api.criar_tabela scheduled__2025-12-17T00:00:00+00:00 [queued]>
+[2025-12-18T11:34:29.018-0300] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_usuarios_api.criar_tabela scheduled__2025-12-17T00:00:00+00:00 [queued]>
+[2025-12-18T11:34:29.018-0300] {taskinstance.py:2856} INFO - Starting attempt 1 of 2
+[2025-12-18T11:34:29.035-0300] {taskinstance.py:2879} INFO - Executing <Task(SqliteOperator): criar_tabela> on 2025-12-17 00:00:00+00:00
+[2025-12-18T11:34:29.037-0300] {standard_task_runner.py:72} INFO - Started process 38808 to run task
+[2025-12-18T11:34:29.040-0300] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'etl_usuarios_api', 'criar_tabela', 'scheduled__2025-12-17T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/meu_etl_users.py', '--cfg-path', '/tmp/tmpke1d10dz']
+[2025-12-18T11:34:29.041-0300] {standard_task_runner.py:105} INFO - Job 3: Subtask criar_tabela
+[2025-12-18T11:34:29.089-0300] {task_command.py:467} INFO - Running <TaskInstance: etl_usuarios_api.criar_tabela scheduled__2025-12-17T00:00:00+00:00 [running]> on host DESKTOP-T24U573.
+[2025-12-18T11:34:29.169-0300] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='voce' AIRFLOW_CTX_DAG_ID='etl_usuarios_api' AIRFLOW_CTX_TASK_ID='criar_tabela' AIRFLOW_CTX_EXECUTION_DATE='2025-12-17T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-17T00:00:00+00:00'
+[2025-12-18T11:34:29.170-0300] {taskinstance.py:731} INFO - ::endgroup::
+[2025-12-18T11:34:29.186-0300] {sql.py:282} INFO - Executing: 
+            CREATE TABLE IF NOT EXISTS usuarios_teste (
+                id INTEGER PRIMARY KEY,
+                nome TEXT NOT NULL,
+                email TEXT NOT NULL
+            );
+        
+[2025-12-18T11:34:29.191-0300] {base.py:84} INFO - Retrieving connection 'sqlite_default'
+[2025-12-18T11:34:29.224-0300] {base.py:84} INFO - Retrieving connection 'sqlite_default'
+[2025-12-18T11:34:29.225-0300] {sql.py:509} INFO - Running statement: 
+            CREATE TABLE IF NOT EXISTS usuarios_teste (
+                id INTEGER PRIMARY KEY,
+                nome TEXT NOT NULL,
+                email TEXT NOT NULL
+            );
+        , parameters: None
+[2025-12-18T11:34:29.236-0300] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-12-18T11:34:29.236-0300] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_usuarios_api, task_id=criar_tabela, run_id=scheduled__2025-12-17T00:00:00+00:00, execution_date=20251217T000000, start_date=20251218T143429, end_date=20251218T143429
+[2025-12-18T11:34:29.255-0300] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2025-12-18T11:34:29.270-0300] {logging_mixin.py:190} WARNING - /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/models/baseoperator.py:1378 AirflowProviderDeprecationWarning: Call to deprecated class SqliteOperator. (Please use `airflow.providers.common.sql.operators.sql.SQLExecuteQueryOperator`.)
+[2025-12-18T11:34:29.292-0300] {taskinstance.py:3891} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-18T11:34:29.299-0300] {local_task_job_runner.py:240} INFO - ::endgroup::

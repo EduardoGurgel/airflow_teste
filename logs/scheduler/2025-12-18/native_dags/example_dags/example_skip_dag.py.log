@@ -1,0 +1,32 @@
+[2025-12-18T11:30:25.771-0300] {processor.py:186} INFO - Started process (PID=37134) to work on /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:30:25.772-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-18T11:30:25.775-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:25.774-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:30:25.784-0300] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:30:25.904-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:25.903-0300] {override.py:1858} INFO - Created Permission View: can read on DAG:example_skip_dag
+[2025-12-18T11:30:25.921-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:25.921-0300] {override.py:1858} INFO - Created Permission View: can delete on DAG:example_skip_dag
+[2025-12-18T11:30:25.931-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:25.931-0300] {override.py:1858} INFO - Created Permission View: can edit on DAG:example_skip_dag
+[2025-12-18T11:30:25.932-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:25.932-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T11:30:25.949-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:25.949-0300] {dag.py:3234} INFO - Creating ORM DAG for example_skip_dag
+[2025-12-18T11:30:25.961-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:25.961-0300] {dag.py:4138} INFO - Setting next_dagrun for example_skip_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T11:30:25.989-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.224 seconds
+[2025-12-18T11:31:30.740-0300] {processor.py:186} INFO - Started process (PID=37540) to work on /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:31:30.741-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-18T11:31:30.751-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:31:30.750-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:31:30.768-0300] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:31:30.792-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:31:30.791-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T11:31:30.829-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:31:30.829-0300] {dag.py:4138} INFO - Setting next_dagrun for example_skip_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T11:31:30.870-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.147 seconds
+[2025-12-18T11:32:26.351-0300] {processor.py:186} INFO - Started process (PID=38005) to work on /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:32:26.353-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-18T11:32:26.356-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:32:26.355-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:32:26.364-0300] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:32:26.386-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:32:26.386-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T11:32:26.421-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:32:26.420-0300] {dag.py:4138} INFO - Setting next_dagrun for example_skip_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T11:32:26.451-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.107 seconds
+[2025-12-18T11:33:23.332-0300] {processor.py:186} INFO - Started process (PID=38386) to work on /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:33:23.333-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-18T11:33:23.336-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:33:23.336-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:33:23.344-0300] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-18T11:33:23.362-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:33:23.362-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T11:33:23.386-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:33:23.385-0300] {dag.py:4138} INFO - Setting next_dagrun for example_skip_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T11:33:23.408-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.085 seconds

@@ -1,0 +1,44 @@
+[2025-12-18T11:30:51.828-0300] {processor.py:186} INFO - Started process (PID=37373) to work on /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:30:51.828-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-12-18T11:30:51.830-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:51.830-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:30:51.833-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:51.832-0300] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-12-18T11:30:51.833-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:30:51.833-0300] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-12-18T11:30:51.834-0300] {processor.py:927} WARNING - No viable dags retrieved from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:30:51.843-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.021 seconds
+[2025-12-18T11:31:56.526-0300] {processor.py:186} INFO - Started process (PID=37824) to work on /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:31:56.528-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-12-18T11:31:56.530-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:31:56.530-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:31:56.535-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:31:56.533-0300] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-12-18T11:31:56.535-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:31:56.535-0300] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-12-18T11:31:56.535-0300] {processor.py:927} WARNING - No viable dags retrieved from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:31:56.547-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.029 seconds
+[2025-12-18T11:32:53.532-0300] {processor.py:186} INFO - Started process (PID=38263) to work on /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:32:53.534-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-12-18T11:32:53.535-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:32:53.535-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:32:53.538-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:32:53.537-0300] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-12-18T11:32:53.538-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:32:53.538-0300] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-12-18T11:32:53.538-0300] {processor.py:927} WARNING - No viable dags retrieved from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:32:53.548-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-12-18T11:33:54.879-0300] {processor.py:186} INFO - Started process (PID=38662) to work on /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:33:54.880-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-12-18T11:33:54.882-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:33:54.882-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:33:54.895-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:33:54.894-0300] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-12-18T11:33:54.895-0300] {logging_mixin.py:190} INFO - [2025-12-18T11:33:54.895-0300] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-12-18T11:33:54.896-0300] {processor.py:927} WARNING - No viable dags retrieved from /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-12-18T11:33:54.918-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/venv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.064 seconds

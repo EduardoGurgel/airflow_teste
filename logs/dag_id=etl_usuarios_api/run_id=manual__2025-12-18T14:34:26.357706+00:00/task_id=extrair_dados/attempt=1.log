@@ -1,0 +1,17 @@
+[2025-12-18T11:34:37.216-0300] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-12-18T11:34:37.228-0300] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_usuarios_api.extrair_dados manual__2025-12-18T14:34:26.357706+00:00 [queued]>
+[2025-12-18T11:34:37.234-0300] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_usuarios_api.extrair_dados manual__2025-12-18T14:34:26.357706+00:00 [queued]>
+[2025-12-18T11:34:37.235-0300] {taskinstance.py:2856} INFO - Starting attempt 1 of 2
+[2025-12-18T11:34:37.250-0300] {taskinstance.py:2879} INFO - Executing <Task(PythonOperator): extrair_dados> on 2025-12-18 14:34:26.357706+00:00
+[2025-12-18T11:34:37.252-0300] {standard_task_runner.py:72} INFO - Started process 38847 to run task
+[2025-12-18T11:34:37.256-0300] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'etl_usuarios_api', 'extrair_dados', 'manual__2025-12-18T14:34:26.357706+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/meu_etl_users.py', '--cfg-path', '/tmp/tmp3nhxq15_']
+[2025-12-18T11:34:37.258-0300] {standard_task_runner.py:105} INFO - Job 6: Subtask extrair_dados
+[2025-12-18T11:34:37.309-0300] {task_command.py:467} INFO - Running <TaskInstance: etl_usuarios_api.extrair_dados manual__2025-12-18T14:34:26.357706+00:00 [running]> on host DESKTOP-T24U573.
+[2025-12-18T11:34:37.382-0300] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='voce' AIRFLOW_CTX_DAG_ID='etl_usuarios_api' AIRFLOW_CTX_TASK_ID='extrair_dados' AIRFLOW_CTX_EXECUTION_DATE='2025-12-18T14:34:26.357706+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-18T14:34:26.357706+00:00'
+[2025-12-18T11:34:37.382-0300] {taskinstance.py:731} INFO - ::endgroup::
+[2025-12-18T11:34:37.813-0300] {python.py:240} INFO - Done. Returned value was: [(1, 'Leanne Graham', 'Sincere@april.biz'), (2, 'Ervin Howell', 'Shanna@melissa.tv'), (3, 'Clementine Bauch', 'Nathan@yesenia.net'), (4, 'Patricia Lebsack', 'Julianne.OConner@kory.org'), (5, 'Chelsey Dietrich', 'Lucio_Hettinger@annie.ca'), (6, 'Mrs. Dennis Schulist', 'Karley_Dach@jasper.info'), (7, 'Kurtis Weissnat', 'Telly.Hoeger@billy.biz'), (8, 'Nicholas Runolfsdottir V', 'Sherwood@rosamond.me'), (9, 'Glenna Reichert', 'Chaim_McDermott@dana.io'), (10, 'Clementina DuBuque', 'Rey.Padberg@karina.biz')]
+[2025-12-18T11:34:37.830-0300] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-12-18T11:34:37.831-0300] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_usuarios_api, task_id=extrair_dados, run_id=manual__2025-12-18T14:34:26.357706+00:00, execution_date=20251218T143426, start_date=20251218T143437, end_date=20251218T143437
+[2025-12-18T11:34:37.872-0300] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2025-12-18T11:34:37.891-0300] {taskinstance.py:3891} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-18T11:34:37.896-0300] {local_task_job_runner.py:240} INFO - ::endgroup::
