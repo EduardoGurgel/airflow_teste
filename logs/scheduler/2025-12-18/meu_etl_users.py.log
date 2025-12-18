@@ -814,3 +814,115 @@
 [2025-12-18T12:28:16.591-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:28:16.591-0300] {dag.py:3211} INFO - Sync 1 DAGs
 [2025-12-18T12:28:16.617-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:28:16.617-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
 [2025-12-18T12:28:16.639-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.097 seconds
+[2025-12-18T12:28:46.837-0300] {processor.py:186} INFO - Started process (PID=58373) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:28:46.839-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:28:46.843-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:28:46.843-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:28:46.866-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:28:46.904-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:28:46.903-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:28:46.950-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:28:46.950-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:28:46.999-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.174 seconds
+[2025-12-18T12:29:17.178-0300] {processor.py:186} INFO - Started process (PID=58507) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:29:17.180-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:29:17.184-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:29:17.184-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:29:17.208-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:29:17.256-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:29:17.255-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:29:17.308-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:29:17.308-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:29:17.344-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.182 seconds
+[2025-12-18T12:29:47.480-0300] {processor.py:186} INFO - Started process (PID=58760) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:29:47.482-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:29:47.487-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:29:47.486-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:29:47.511-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:29:47.547-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:29:47.547-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:29:47.602-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:29:47.601-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:29:47.635-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.167 seconds
+[2025-12-18T12:30:17.761-0300] {processor.py:186} INFO - Started process (PID=59068) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:30:17.762-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:30:17.764-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:30:17.763-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:30:17.777-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:30:17.801-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:30:17.800-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:30:17.826-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:30:17.826-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:30:17.849-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.095 seconds
+[2025-12-18T12:30:48.096-0300] {processor.py:186} INFO - Started process (PID=59402) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:30:48.105-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:30:48.106-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:30:48.106-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:30:48.121-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:30:48.147-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:30:48.146-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:30:48.178-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:30:48.177-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:30:48.202-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.182 seconds
+[2025-12-18T12:31:18.352-0300] {processor.py:186} INFO - Started process (PID=59784) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:31:18.353-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:31:18.355-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:31:18.355-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:31:18.368-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:31:18.391-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:31:18.391-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:31:18.418-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:31:18.418-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:31:18.443-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.097 seconds
+[2025-12-18T12:31:48.553-0300] {processor.py:186} INFO - Started process (PID=60026) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:31:48.554-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:31:48.556-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:31:48.556-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:31:48.569-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:31:48.592-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:31:48.592-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:31:48.616-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:31:48.616-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:31:48.639-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.092 seconds
+[2025-12-18T12:32:18.738-0300] {processor.py:186} INFO - Started process (PID=60251) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:32:18.739-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:32:18.742-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:32:18.741-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:32:18.755-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:32:18.781-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:32:18.781-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:32:18.811-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:32:18.811-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:32:18.836-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.106 seconds
+[2025-12-18T12:32:49.048-0300] {processor.py:186} INFO - Started process (PID=60381) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:32:49.049-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:32:49.053-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:32:49.052-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:32:49.074-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:32:49.110-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:32:49.109-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:32:49.157-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:32:49.156-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:32:49.193-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.158 seconds
+[2025-12-18T12:33:19.335-0300] {processor.py:186} INFO - Started process (PID=60651) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:33:19.338-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:33:19.340-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:33:19.340-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:33:19.360-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:33:19.387-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:33:19.387-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:33:19.425-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:33:19.425-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:33:19.453-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.127 seconds
+[2025-12-18T12:33:49.619-0300] {processor.py:186} INFO - Started process (PID=60821) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:33:49.620-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:33:49.622-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:33:49.621-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:33:49.635-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:33:49.657-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:33:49.657-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:33:49.685-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:33:49.685-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:33:49.712-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.100 seconds
+[2025-12-18T12:34:19.902-0300] {processor.py:186} INFO - Started process (PID=61056) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:34:19.903-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:34:19.906-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:34:19.906-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:34:19.922-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:34:19.948-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:34:19.948-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:34:19.978-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:34:19.978-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:34:20.007-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.112 seconds
+[2025-12-18T12:34:50.203-0300] {processor.py:186} INFO - Started process (PID=61154) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:34:50.206-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:34:50.209-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:34:50.208-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:34:50.224-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:34:50.248-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:34:50.248-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:34:50.275-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:34:50.275-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:34:50.298-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.102 seconds
+[2025-12-18T12:35:20.493-0300] {processor.py:186} INFO - Started process (PID=61470) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:35:20.495-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:35:20.499-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:35:20.498-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:35:20.517-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:35:20.547-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:35:20.547-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:35:20.575-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:35:20.575-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:35:20.601-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.118 seconds
+[2025-12-18T12:35:50.771-0300] {processor.py:186} INFO - Started process (PID=61753) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:35:50.772-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:35:50.774-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:35:50.774-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:35:50.785-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:35:50.808-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:35:50.807-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:35:50.842-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:35:50.842-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:35:50.865-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.100 seconds
+[2025-12-18T12:36:21.065-0300] {processor.py:186} INFO - Started process (PID=62157) to work on /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:36:21.066-0300] {processor.py:914} INFO - Processing file /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py for tasks to queue
+[2025-12-18T12:36:21.070-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:36:21.069-0300] {dagbag.py:587} INFO - Filling up the DagBag from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:36:21.088-0300] {processor.py:925} INFO - DAG(s) 'etl_usuarios_api' retrieved from /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py
+[2025-12-18T12:36:21.120-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:36:21.119-0300] {dag.py:3211} INFO - Sync 1 DAGs
+[2025-12-18T12:36:21.149-0300] {logging_mixin.py:190} INFO - [2025-12-18T12:36:21.149-0300] {dag.py:4138} INFO - Setting next_dagrun for etl_usuarios_api to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T12:36:21.175-0300] {processor.py:208} INFO - Processing /home/eduardogurgel/projeto_airflow/dags/meu_etl_users.py took 0.118 seconds
